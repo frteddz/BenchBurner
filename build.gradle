@@ -16,6 +16,7 @@ sourceSets {
 			exclude 'fr/teddz/benchburner/b2/**'
 			exclude 'fr/teddz/benchburner/b3/**'
 			exclude 'fr/teddz/benchburner/b4/**'
+			exclude 'fr/teddz/benchburner/b5/**'
 		}
 	}
 }
@@ -61,7 +62,7 @@ test {
 	useJUnitPlatform()
 }
 
-def bucketJarTasks = ['b1:remapJar', 'b2:remapJar', 'b3:remapJar', 'b4:jar']
+def bucketJarTasks = ['b1:remapJar', 'b2:remapJar', 'b3:remapJar', 'b4:jar', 'b5:jar']
 
 tasks.register('universalJar', Zip) {
 	archiveBaseName = 'benchburner'
