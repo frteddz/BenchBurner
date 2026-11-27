@@ -9,6 +9,7 @@ private Buckets() {
 static PlatformEntry pick(String version) {
 int[] parts = parse(version);
 if (parts == null) return load(4);
+if (parts[0] == 26) return parts[1] >= 3 ? load(5) : load(4);
 if (parts[0] != 1) return load(4);
 if (parts[1] > 21) return load(4);
 if (parts[1] < 21) return load(1);
