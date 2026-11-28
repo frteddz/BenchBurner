@@ -16,7 +16,7 @@ benchburner is an msi afterburner style overlay for minecraft with a built in be
 
 if your game runs like a powerpoint after installing 47 performance mods, now you can watch it happen live, with a graph. you're welcome.
 
-client-side only. your server admin never finds out about your 12 fps.
+client-side only. your server admin never finds out about your 12 fps
 
 ## features
 
