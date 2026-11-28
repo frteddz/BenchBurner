@@ -121,7 +121,7 @@ so that's benchburner. it shows your fps, records your runs, and never lies to y
 
 if you like it, leave a follow or a ko-fi, it helps more than you think. if you hate it, open an issue and tell me why. if your fps is bad, that's not my fault, i just made the graph.
 
-now go benchmark something.
+now go benchmark something like your grandma's 18 year old pc
 
 ---
 
