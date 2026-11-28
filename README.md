@@ -117,7 +117,7 @@ open an [issue](https://github.com/frteddz/BenchBurner/issues) on github with wh
 
 ## conclusion
 
-so that's benchburner. it shows your fps, records your runs, and never lies to you, which is more than i can say for most things on the internet.
+so that's benchburner. it shows your fps, records your runs, and never lies to you, which is way more than i can say for most things on the internet.
 
 if you like it, leave a follow or a ko-fi, it helps more than you think. if you hate it, open an issue and tell me why. if your fps is bad, that's not my fault, i just made the graph.
 
@@ -131,7 +131,7 @@ now go benchmark something like your grandma's 18 year old pc
 ./gradlew build
 ```
 
-the jar ends up in `build/libs`. it compiles the same way every other fabric mod does, no magic, no vibes.
+the jar ends up in `build/libs`
 
 ## license
 
