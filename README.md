@@ -39,7 +39,7 @@ client-side only. your server admin never finds out about your 12 fps
 - `O` hide or show overlay
 - `B` benchmark world
 
-all of them live in a dedicated benchburner category in the controls screen, rebind as you like.
+all of them live in a dedicated benchburner category in the controls screen, rebind as you like
 
 ## benchmark
 
